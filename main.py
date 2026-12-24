@@ -77,7 +77,7 @@ def command(cmd):
         directs = set()
         while (dir_ := input("where do we search? ").strip()) != "":
             if dir_ == "///locs":
-                for location in paths.locations():
+                for location in paths.get_locations():
                     if os.path.isdir(location):
                         directs.add(location)
             elif os.path.isdir(dir_):
